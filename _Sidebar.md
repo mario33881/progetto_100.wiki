@@ -1,5 +1,5 @@
 # [Home](https://github.com/mario33881/progetto_100/wiki)
-## English ![](https://i.imgur.com/Aco2rE2.png) ![](https://i.imgur.com/ZpYs5ta.png)
+## English ![](https://i.imgur.com/ij6iQns.png) ![](https://i.imgur.com/upMJfC3.png)
 * User Guide
 * Customization
 * Raspberry Pi
