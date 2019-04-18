@@ -11,7 +11,7 @@
 * Node MCU
   * environment setup
   * code
-## Italiano ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/Italy%402x.svg?sanitize=true)
+## Italiano ![](https://i.imgur.com/5i2XhiU.png)
 * Manuale Utente
 * Personalizzazioni
 * Raspberry Pi
