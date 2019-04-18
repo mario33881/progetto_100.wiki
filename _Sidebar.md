@@ -12,7 +12,7 @@
   * environment setup
   * code
 ## Italiano ![](https://i.imgur.com/5i2XhiU.png)
-* Manuale Utente
+* [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
 * Personalizzazioni
 * Raspberry Pi
   * rete
