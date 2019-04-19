@@ -4,10 +4,11 @@
 * Customization
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_eng)
   * [network](https://github.com/mario33881/progetto_100/wiki/Network)
-  * database
   * web server
     * frontend
     * backend
+  * database
+
 * Node MCU
   * environment setup
   * code
@@ -16,10 +17,11 @@
 * Personalizzazioni
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
   * [rete](https://github.com/mario33881/progetto_100/wiki/Rete)
-  * database
   * server web
     * frontend
     * backend
+  * database
+
 * Node MCU
   * configurazione ambiente
   * codice
