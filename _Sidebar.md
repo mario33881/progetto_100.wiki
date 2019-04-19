@@ -8,7 +8,6 @@
     * frontend
     * backend
   * database
-
 * Node MCU
   * environment setup
   * code
@@ -21,7 +20,6 @@
     * frontend
     * backend
   * database
-
 * Node MCU
   * configurazione ambiente
   * codice
