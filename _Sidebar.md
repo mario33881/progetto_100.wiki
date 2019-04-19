@@ -14,7 +14,7 @@
 ## Italiano ![](https://i.imgur.com/5i2XhiU.png)
 * [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
 * Personalizzazioni
-* Raspberry Pi
+* [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
   * rete
   * database
   * server web
