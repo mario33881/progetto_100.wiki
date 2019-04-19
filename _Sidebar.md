@@ -3,7 +3,7 @@
 * [User Guide](https://github.com/mario33881/progetto_100/wiki/User_guide)
 * Customization
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_eng)
-  * network
+  * [network](https://github.com/mario33881/progetto_100/wiki/Network)
   * database
   * web server
     * frontend
