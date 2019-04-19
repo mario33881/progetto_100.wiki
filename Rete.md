@@ -1,12 +1,12 @@
 # Rete
-![](https://i.imgur.com/7nWWplK.png) <br / >
+![](https://i.imgur.com/7nWWplK.png) <br />
 Installeremo [hostapd](https://wiki.gentoo.org/wiki/Hostapd) e lo configureremo per creare una rete standalone a cui si collegheranno i node MCU. Abbiamo scelto di non usare il servizio dhcp, imposteremo gli ip statici su ogni Node MCU
 > Queste instruzioni sono state prese e tradotte dalla [guida ufficiale](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) sul sito raspberrypi.org.
 Sono state saltate le parti del servizio dhcp
 
 ## Passaggi preliminari
 ### Aggiornare raspbian
-![](https://i.imgur.com/NZ9Tl7f.png) <br / >
+![](https://i.imgur.com/NZ9Tl7f.png) <br />
 E' importante assicurarsi che il raspberry utilizzi gli ultimi aggiornamenti di raspbian.
 Per fare tutti gli aggiornamenti esegui questi comandi sul terminale:
 
@@ -18,7 +18,7 @@ contenuti nei repository degli aggiornamenti e
 il secondo recupera gli aggiornamenti e li installa. “-y” accetta in
 anticipo l’installazione degli aggiornamenti
 ### Installazione Hostapd
-![](https://i.imgur.com/UprMH6c.jpg) <br / >
+![](https://i.imgur.com/UprMH6c.jpg) <br />
 Installa hostapd e conferma l’installazione con -y:
 
     sudo apt-get install hostapd -y
@@ -28,14 +28,14 @@ Ferma il servizio hostapd, perche’ bisogna prima modificare i file di configur
     sudo systemctl stop hostapd
 
 ### Riavviare
-![](https://i.imgur.com/EWKLMqu.jpg) <br / >
+![](https://i.imgur.com/EWKLMqu.jpg) <br />
 Riavviare per assicurarsi che tutto sia installato e aggiornato
 correttamente
 
     sudo reboot
 
 ## Configurare l’IP statico
-![](https://i.imgur.com/sAjs2nM.png) <br / >
+![](https://i.imgur.com/sAjs2nM.png) <br />
 Il raspberry si comportera’ come server all’interno della sua rete, quindi ha bisogno di un indirizzo IP statico impostato sulla sua interfaccia
 wireless (wlan0).
 > in questo esempio la rete creata avra’ indirizzo 192.168.4.0,
@@ -69,7 +69,7 @@ impostazioni sono state modificate:
     sudo systemctl daemon-reload
 
 ## Configurare hostapd
-![](https://i.imgur.com/MViOgCL.png) <br / >
+![](https://i.imgur.com/MViOgCL.png) <br />
 Apre il file ‘/etc/hostapd/hostapd.conf’ con l’editor di testo chiamato
 “nano":
     
@@ -108,7 +108,7 @@ Modificare la riga che inizia con “#DAEMON_CONF” con questa riga:
     DAEMON_CONF="/etc/hostapd/hostapd.conf"
 
 ## Avviare hostapd e configurare ROUTING e MASQUERADE
-![](https://i.imgur.com/o11eoDJ.png) <br / >
+![](https://i.imgur.com/o11eoDJ.png) <br />
 Aprire il file ‘/etc/sysctl.conf’:
 
     sudo nano /etc/sysctl.conf
@@ -137,7 +137,7 @@ e inserire nella riga sopra a “exit 0”:
 > il file ‘/etc/rc.local’ contiene comandi e programmi che vengono eseguiti ad ogni boot/avvio del raspberry
 
 ## Conclusione
-![](https://i.imgur.com/hAdW8KW.png) <br / >
+![](https://i.imgur.com/hAdW8KW.png) <br />
 Eseguire un ultimo riavvio con il comando:
     
     sudo reboot
@@ -145,7 +145,7 @@ Eseguire un ultimo riavvio con il comando:
 Ora la rete dovrebbe essere visibile e accessibile da tutti i dispositivi che possono accedere a reti wireless, come cellulari e tablet.
 
 ## Attenzione
-![](https://i.imgur.com/eWzIRUa.png) <br / >
+![](https://i.imgur.com/eWzIRUa.png) <br />
 Con questa configurazione il raspberry NON possiede un server DHCP che e’ in grado di distribuire dinamicamente gli indirizzi IP, quindi per collegarsi e’ necessario specificare tra le impostazioni avanzate durante il collegamento alla rete l’indirizzo ip del nostro dispositivo:
 
     IP: statico
@@ -159,7 +159,7 @@ Dove “x” e’ qualsiasi numero compreso tra 2 e 254 compresi
 > Potrebbe non essere necessario configurare tutti i parametri qui sotto, come i “DNS” mentre altri parametri, come “Gateway” e “Lunghezza prefisso rete”, potrebbero essersi impostati dopo l’inserimento dell’indirizzo IP
 
 ## Risoluzione problemi
-![](https://i.imgur.com/cfdz3VB.png) <br / >
+![](https://i.imgur.com/cfdz3VB.png) <br />
 Se ci sono problemi dopo aver svolto la procedura, ricontrollare i passaggi e POI seguire le istruzioni riguardanti il problema qua sotto.
 
 ### Indirizzo IP statico non configurato
