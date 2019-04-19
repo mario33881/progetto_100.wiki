@@ -15,7 +15,7 @@
 * [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
 * Personalizzazioni
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
-  * rete
+  * [rete](https://github.com/mario33881/progetto_100/wiki/Rete)
   * database
   * server web
     * frontend
