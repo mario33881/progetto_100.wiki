@@ -2,7 +2,7 @@
 ## English ![](https://i.imgur.com/ij6iQns.png) ![](https://i.imgur.com/upMJfC3.png)
 * [User Guide](https://github.com/mario33881/progetto_100/wiki/User_guide)
 * Customization
-* Raspberry Pi
+* [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_eng)
   * network
   * database
   * web server
