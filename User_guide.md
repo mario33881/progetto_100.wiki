@@ -8,7 +8,7 @@ This pages allow to:
 * see the latest (in realtime) readings of temperature and humidity for each room.
 * If you click/touch the room, you can see temperature and humidty charts of a certain period of time (selectable from the settings)
 * If you click/touch the bottom-left button you can see infos about this project (in Italian!)
-* If you click/touch the bottom-left button you go to the settings page
+* If you click/touch the bottom-right button you go to the settings page
 
 ## Charts / Readings details
 ![](https://i.imgur.com/WLxOBgX.png) <br />
