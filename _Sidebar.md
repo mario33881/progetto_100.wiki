@@ -17,7 +17,7 @@
 * Personalizzazioni
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
   * [rete](https://github.com/mario33881/progetto_100/wiki/Rete)
-  * server web
+  * [server web](https://github.com/mario33881/progetto_100/wiki/Server_web)
     * frontend
     * backend
   * database
