@@ -20,6 +20,6 @@
     * backend
   * [database](https://github.com/mario33881/progetto_100/wiki/Database_ita)
   * [rete](https://github.com/mario33881/progetto_100/wiki/Rete)
-* Node MCU
+* [Node MCU](https://github.com/mario33881/progetto_100/wiki/Node_mcu_ita)
   * configurazione ambiente
   * codice
