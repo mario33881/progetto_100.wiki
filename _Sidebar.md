@@ -9,7 +9,7 @@
   * [database](https://github.com/mario33881/progetto_100/wiki/Database_eng)
   * [network](https://github.com/mario33881/progetto_100/wiki/Network)
 * [Node MCU](https://github.com/mario33881/progetto_100/wiki/Node_mcu_eng)
-  * environment setup
+  * [environment setup](https://github.com/mario33881/progetto_100/wiki/Environment_setup)
   * code
 ## Italiano ![](https://i.imgur.com/5i2XhiU.png)
 * [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
