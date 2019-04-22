@@ -8,7 +8,7 @@
     * backend
   * [database](https://github.com/mario33881/progetto_100/wiki/Database_eng)
   * [network](https://github.com/mario33881/progetto_100/wiki/Network)
-* Node MCU
+* [Node MCU](https://github.com/mario33881/progetto_100/wiki/Node_mcu_eng)
   * environment setup
   * code
 ## Italiano ![](https://i.imgur.com/5i2XhiU.png)
