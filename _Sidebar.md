@@ -1,7 +1,7 @@
 # [Home](https://github.com/mario33881/progetto_100/wiki)
 ## English ![](https://i.imgur.com/ij6iQns.png) ![](https://i.imgur.com/upMJfC3.png)
 * [User Guide](https://github.com/mario33881/progetto_100/wiki/User_guide)
-* Customization
+* [Customization](https://github.com/mario33881/progetto_100/wiki/Customization)
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_eng)
   * [web server](https://github.com/mario33881/progetto_100/wiki/Web_server)
     * frontend
