@@ -13,7 +13,7 @@
   * code
 ## Italiano ![](https://i.imgur.com/5i2XhiU.png)
 * [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
-* Personalizzazioni
+* [Personalizzazioni](https://github.com/mario33881/progetto_100/wiki/Personalizzazione)
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
   * [server web](https://github.com/mario33881/progetto_100/wiki/Server_web)
     * frontend
