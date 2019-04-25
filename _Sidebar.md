@@ -11,7 +11,7 @@
 * [Node MCU](https://github.com/mario33881/progetto_100/wiki/Node_mcu_eng)
   * [environment setup](https://github.com/mario33881/progetto_100/wiki/Environment_setup)
   * code
-## Italiano ![](https://i.imgur.com/5i2XhiU.png)
+## [Italiano](https://github.com/mario33881/progetto_100/wiki/Indice) ![](https://i.imgur.com/5i2XhiU.png)
 * [Manuale Utente](https://github.com/mario33881/progetto_100/wiki/Manuale_utente)
 * [Personalizzazioni](https://github.com/mario33881/progetto_100/wiki/Personalizzazione)
 * [Raspberry Pi](https://github.com/mario33881/progetto_100/wiki/Raspberry_pi_ita)
