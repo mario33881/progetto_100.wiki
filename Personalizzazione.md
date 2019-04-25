@@ -25,6 +25,10 @@ Aggiungi 2 caselle di testo per ogni stanza:
 
 Ti suggerisco di aggiungere un'altra casella di testo per stanza per indicare quali sono le stanze
 
+Se non vuoi il fastidioso problema che premendo/cliccando un elemento non ti porta alla pagina dei grafici,
+seleziona l'elemento, vai nell' "editor XML" nel menu a destra, metti "class" nella casella di testo sulla sinistra del pulsante "imposta" e nella casella di testo sotto metti "x" + il nome della stanza e poi premi il pulsante "imposta".
+> per esempio metti "xcucina" se la stanza si chiama "cucina"
+
 Quando hai finito di creare la tua planimetria vai su file, proprieta' del documento, nella tab "pagina" vai nella sezione "personalizzata", clicca sul piu' vicino a "Ridimensiona pagina a contenuto..." e premi il pulsante "Ridimensiona pagina a disegno o selezione".
 
 Chiudi la finestra, clicca su file, salva come..., e posiziona il file svg file nella cartella maps:
