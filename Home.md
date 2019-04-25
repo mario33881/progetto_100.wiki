@@ -20,5 +20,5 @@ L'obiettivo principale era collaborare con altre scuole per costruire una casa c
 * sistema di monitoraggio temperatura e umidita': queste pagine riguardano questa parte!
 
 ## Language Selection / Selezione Lingua
-* [Click here to read the english written wiki ]() ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/uk%402x.svg?sanitize=true) ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/USA%402x.svg?sanitize=true)
+* [Click here to read the english written wiki ](https://github.com/mario33881/progetto_100/wiki/Index) ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/uk%402x.svg?sanitize=true) ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/USA%402x.svg?sanitize=true)
 * [Premi qui per leggere la wiki in italiano]() ![](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/Italy%402x.svg?sanitize=true)
