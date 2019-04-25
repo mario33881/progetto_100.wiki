@@ -17,13 +17,17 @@ Start by placing rettangles and squares for each room, in inkscape you can chang
 Change the ID of the object property menu on the right to the name of the room (it must match the name of the nodemcu id ih the sketch)
 > An example might be "kitchen"
 
-Add two text boxex per room:
+Add two text boxes per room:
 * temperature text box: set the ID to "t" + the name of the room 
 > for example set the ID to "tkitchen" if the room is called "kitchen"
 * humidity text box: set the ID to "h" + the name of the room
 > for example set the ID to "hkitchen" if the room is called "kitchen"
 
 I also suggest you to add one more text box per room as a label to know what room is which.
+
+If you don't want to have the annoying problem that touching/clicking an element doesn't take you to the charts page,
+select the element, go in the "XML editor" on the right menu, put "class "in the text box on the left of the "set" button, in the text box below put in "x" + the name of the room and then click the "set" button.
+> > for example set the ID to "xkitchen" if the room is called "kitchen"
 
 When you have finished creating your plan go to file, document properties, in the page tab go to the personalization section, click the plus sign next to "resize page to its content" and click the button "resize page to its drawing or selection".
 
