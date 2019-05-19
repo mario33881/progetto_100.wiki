@@ -6,6 +6,29 @@ This page is an index (with small description) of the instructions to follow to 
 * create an Access Point where the node MCUs are going to connect to
 > You should follow this order
 
+## Automatic setup
+From the 01_03 commit you can execute a script to automatically install
+and set up everything:
+1. Install Raspbian
+2. Download this repository
+3. Go to the ```raspberry/auto``` folder and open the terminal
+4. Set the sh files as executable with this command:
+```
+find . -type f -iname "*.sh" -exec chmod +x {} \;
+```
+5. Change these variables to your liking in the ```autoinstall.sh``` file
+```
+mysqlpass : password for mysql (user is root)
+touchdevice : device with touch input
+hostapd_ip : static ip of raspberry pi
+hostapd_ssid : name of the Access Point network
+hostapd_password : password to connect to the AP
+```
+6. Execute the file by entering this command:
+```
+./autoinstall.sh
+```
+
 ## [Web server](https://github.com/mario33881/progetto_100/wiki/Web_server)
 ![](https://i.imgur.com/OUVEB8c.png) <br />
 Apache is a web server that helps us host the web application on the raspberry itself.
