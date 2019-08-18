@@ -22,4 +22,4 @@
   * [rete](https://github.com/mario33881/progetto_100/wiki/Rete)
 * [Node MCU](https://github.com/mario33881/progetto_100/wiki/Node_mcu_ita)
   * [configurazione ambiente](https://github.com/mario33881/progetto_100/wiki/Configurazione_ambiente)
-  * codice
+  * [codice](https://github.com/mario33881/progetto_100/wiki/nodemcu_code_ita)
