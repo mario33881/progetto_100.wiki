@@ -73,6 +73,7 @@ Dentro la cartella:
 Cambierai le credenziali nella pagina "Database"
 
 ## Piu' informazioni riguardo il sistema
-Quando le pagine sono pronte, Guarda queste pagine della wiki:
-* backend
-* frontend
+
+* [descrizione breve sistema monitoraggio](https://github.com/mario33881/progetto_100/wiki/Webserver_descrizione_breve)
+* [descrizione per navigazione](https://github.com/mario33881/progetto_100/wiki/Webserver_descrizione_navigazione)
+* descrizione per componente (TODO)
